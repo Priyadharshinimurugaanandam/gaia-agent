@@ -1,0 +1,12 @@
+gradio>=4.0.0
+smolagents[litellm]
+requests
+pandas
+pypdf
+markdownify
+duckduckgo-search
+wikipedia
+python-dotenv
+huggingface-hub
+litellm
+groq
